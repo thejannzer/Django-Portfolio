@@ -1,5 +1,5 @@
 from django.apps import AppConfig
 
 
-class ShopAppConfig(AppConfig):
+class PortfolioAppConfig(AppConfig):
     name = 'portfolio_app'

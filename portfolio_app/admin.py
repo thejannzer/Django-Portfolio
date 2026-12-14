@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import ShoppingItem
+from .models import PortfolioItem
 
 # Register your models here.
-admin.site.register(ShoppingItem)   #ShoppingItems zur admin Seite hinzufügen
+admin.site.register(PortfolioItem)   #ShoppingItems zur admin Seite hinzufügen

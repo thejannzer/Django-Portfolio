@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from .models import ShoppingItem
+from .models import PortfolioItem
 
 # Create your views here.
 
