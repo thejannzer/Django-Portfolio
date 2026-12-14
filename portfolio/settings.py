@@ -41,7 +41,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'shop_app'                      #eigene App hinzufügen (Shop_app)
+    'portfolio_app'                      #eigene App hinzufügen (Shop_app)
 ]
 
 MIDDLEWARE = [
