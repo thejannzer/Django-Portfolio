@@ -5,3 +5,4 @@ from .models import ShoppingItem
 
 def portfolio(request):
     return render(request, 'portfolio.html', {'projects': []})
+
