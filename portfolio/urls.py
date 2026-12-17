@@ -20,5 +20,5 @@ from portfolio_app.views import portfolio
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('/', portfolio) #pfad zu portfolio.html in views.py
+    path('', portfolio) #pfad zu portfolio.html in views.py
 ]
